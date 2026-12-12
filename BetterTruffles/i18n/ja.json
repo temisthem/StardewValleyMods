@@ -6,5 +6,6 @@
   "bubble-y-offset": "吹き出しのY位置",
   "bubble-x-offset": "吹き出しのX位置",
   "opacity": "不透明度",
-  "bubble-size": "吹き出しサイズ"
+  "bubble-size": "吹き出しサイズ",
+  "pigs-dig-in-flooring": "床材の上でもブタがトリュフを掘り出す"
 }

@@ -8,5 +8,10 @@
   "bubble-x-offset": "吹き出しのX位置",
   "emote-interval": "吹き出しの表示間隔（ミリ秒）",
   "opacity": "不透明度",
-  "bubble-size": "吹き出しサイズ"
+  "bubble-size": "吹き出しサイズ",
+  "display-bubble-for-fertilizers": "肥料の吹き出しを表示する",
+  "display-bubble-for-seeds": "タネの吹き出しを表示する",
+  "default-toggle-on": "初期状態で表示する",
+  "default-toggle-on-tooltip": "切り替えキーを設定している場合、初期状態で吹き出しを表示します。",
+  "no-animation": "アニメーションなし"
 }
